@@ -1,0 +1,27 @@
+{
+  "name": "email-triage-assistant",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NottNovi/email-triage-assistant.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NottNovi/email-triage-assistant/issues"
+  },
+  "homepage": "https://github.com/NottNovi/email-triage-assistant#readme",
+  "dependencies": {
+    "@google-cloud/local-auth": "^2.1.0",
+    "dotenv": "^17.4.2",
+    "googleapis": "^105.0.0",
+    "openai": "^6.46.0"
+  }
+}
